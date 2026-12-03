@@ -1,6 +1,6 @@
 # Sweater Palettes
 
-[https://yikaikuo.com/sweater-palettes](https://yikaikuo.com/sweater-palettes)
+[sweaterpalettes.com](https://sweaterpalettes.com/)
 <br>
 A visual index of two thousand outerwear pieces, searchable by color palette. 
 <br>
